@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E-Commerce Header</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="index.css">
+  
+  <link rel="stylesheet" href="SeasonalOffers.css">
+</head>
+<body>
+
+<!-- ===== TOP HEADER ===== -->
+<div class="top-bar py-2">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+
+      <!-- Logo -->
+      <div class="col-md-3 col-6 d-flex align-items-center">
+        <i class="bi bi-cart-fill logo-icon"></i>
+        <span class="brand-text ms-2">Navisydharth</span>
+      </div>
+
+      <!-- Search -->
+      <div class="col-md-6 d-none d-md-block">
+        <div class="search-box">
+          <input type="text" class="form-control" placeholder="Search products...">
+          <i class="bi bi-search"></i>
+        </div>
+      </div>
+
+      <!-- Login + Cart -->
+      <div class="col-md-3 col-6 text-end">
+        <select class="form-select form-select-sm d-inline w-auto" id="loginSelect">
+          <option>Login</option>
+          <option>Profile</option>
+          <option>Orders</option>
+          <option>Logout</option>
+        </select>
+        <i class="bi bi-cart ms-3 cart-icon"></i>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+  <div class="container-fluid">
+
+    <!-- Mobile Search -->
+    <div class="d-lg-none w-100 mb-2">
+      <div class="search-box">
+        <input type="text" class="form-control" placeholder="Search products...">
+        <i class="bi bi-search"></i>
+      </div>
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto">
+       <li class="nav-item"><a class="nav-link" href="index.css">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="Men.html">Men</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Women.html">Women</a></li>
+        <li class="nav-item"><a class="nav-link" href="Electronics.html">Electronics</a></li>
+        <li class="nav-item"><a class="nav-link" href="HomeAccs.html">Home Accs</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!------------------------------------Header---------------------------------->
+<div class="container my-4">
+
+  <!-- ===== SEASONAL OFFER ===== -->
+  <div class="offer-banner mb-5">
+    <div class="offer-content">
+      <h2>Seasonal Offers</h2>
+      <p>Explore the latest fashion</p>
+      <button onclick="shopNow()">Shop Now</button>
+    </div>
+  </div>
+
+  <!-- ===== CATEGORIES ===== -->
+  <h5 class="section-title">Categories</h5>
+  <div class="row g-3 mb-5 text-center">
+
+    <div class="col-md-3 col-6">
+      <div class="category-card">
+        <img src="b1.PNG">
+        <span>Men</span>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-6">
+      <div class="category-card active">
+        <img src="b2.PNG">
+        <span>Women</span>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-6">
+      <div class="category-card">
+        <img src="b3.PNG">
+        <span>Electronics</span>
+      </div>
+    </div>
+
+    <div class="col-md-3 col-6">
+      <div class="category-card">
+        <img src="b4.PNG">
+        <span>Home Appliances</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <h5 class="section-title">Featured Products</h5>
+
+  <div class="row g-4">
+
+    <div class="col-lg-4 col-md-6">
+      <div class="product-card">
+        <img src="img7.PNG">
+        <div class="overlay">
+          <h6>Stylish Jacket</h6>
+          <p>₹3000</p>
+          <button onclick="addToCart('Stylish Jacket')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="product-card">
+        <img src="img8.PNG">
+        <div class="overlay">
+          <h6>Casual Shirts</h6>
+          <p>₹900</p>
+          <button onclick="addToCart('Casual Shirts')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="product-card">
+        <img src="img9.PNG">
+        <div class="overlay">
+          <h6>Elegant Dresses</h6>
+          <p>₹3400</p>
+          <button onclick="addToCart('Elegant Dresses')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="product-card">
+        <img src="img10.PNG">
+        <div class="overlay">
+          hothes & Appliances
+          <p>₹18000</p>
+          <button onclick="addToCart('Washing Machine')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="product-card">
+        <img src="img11.PNG">
+        <div class="overlay">
+          <h6>Bluetooth</h6>
+          <p>₹2000</p>
+          <button onclick="addToCart('Bluetooth')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4 col-md-6">
+      <div class="product-card">
+        <img src="img12.PNG">
+        <div class="overlay">
+          <h6>Monitors</h6>
+          <p>₹28000</p>
+          <button onclick="addToCart('Monitors')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!----------------------------------------------------------------------->
+<div class="container my-5">
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <div class="why-us p-4 rounded mb-5">
+    <div class="row align-items-center">
+
+      <!-- Image -->
+      <div class="col-lg-4 text-center mb-4 mb-lg-0">
+        <img src="e.PNG" class="img-fluid rounded" alt="">
+      </div>
+
+      <!-- Content -->
+      <div class="col-lg-8">
+        <h3 class="fw-bold mb-4">Why Choose<br>us?</h3>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h6>Extend the website functionality</h6>
+            <p>
+              Our team can integrate third party API or extension with your
+              ecommerce store to extend functionality.
+            </p>
+          </div>
+
+          <div class="col-md-6">
+            <h6>100% customizable website</h6>
+            <p>
+              We design and develop websites which can be customized whenever
+              you want to fit business needs.
+            </p>
+          </div>
+
+          <div class="col-md-6">
+            <h6>Flexibility</h6>
+            <p>
+              According to user needs, we design flexible websites that can be
+              changed according to business growth.
+            </p>
+          </div>
+
+          <div class="col-md-6">
+            <h6>Simple Administration</h6>
+            <p>
+              Simple admin interface helps keep your website smooth, stable and
+              manageable.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <div class="testimonials p-4 rounded">
+    <h5 class="text-center mb-4">
+      Too Good to Be True? <strong>Our Customers Disagree</strong>
+    </h5>
+
+    <div class="row g-4">
+
+      <!-- Testimonial Card -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            Very professional, responsive, and easy to work with!
+          </p>
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/1.jpg">
+            <span>Jessica Taylor</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★☆</div>
+          <p>
+            Everything was extremely well organized and transparent.
+          </p>
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/men/2.jpg">
+            <span>David Jones</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            The team paid great attention to detail and met all deadlines.
+          </p>
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/3.jpg">
+            <span>Divya</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            Exceptional service! Above and beyond expectations.
+          </p>
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/4.jpg">
+            <span>Sarah Williams</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            Great overall experience. Highly recommended!
+          </p>
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/5.jpg">
+            <span>Righana</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>
+            Fast, reliable, and incredibly professional.
+          </p>
+          <div class="user">
+            <img src="https://randomuser.me/api/portraits/women/6.jpg">
+            <span>Meghana</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-------------------------------------------------Footer----------------------------------------------------------->
+<footer class="footer mt-5">
+  <div class="container py-4">
+
+    <div class="row text-center text-md-start">
+
+      <!-- About -->
+      <div class="col-md-3 col-6 mb-3">
+        <h6>About</h6>
+        <ul>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Stories</a></li>
+          <li><a href="#">Corporate information</a></li>
+        </ul>
+      </div>
+
+      <!-- Help -->
+      <div class="col-md-3 col-6 mb-3">
+        <h6>Help</h6>
+        <ul>
+          <li><a href="#">Payments</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Cancellations</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Email -->
+      <div class="col-md-3 col-6 mb-3">
+        <h6>Email</h6>
+        <p class="text-muted">navshyadhaksh@gmail.com</p>
+
+        <h6 class="mt-3">Social</h6>
+        <div class="social-icons">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-twitter-x"></i>
+          <i class="bi bi-pinterest"></i>
+          <i class="bi bi-instagram"></i>
+        </div>
+      </div>
+
+      <!-- Address -->
+      <div class="col-md-3 col-6 mb-3">
+        <h6>Address</h6>
+        <p class="text-muted small">
+          12, south street, tamil nadu<br>
+          India – 600001<br>
+          Ph: 9876543210
+        </p>
+      </div>
+
+    </div>
+
+    <hr class="footer-line">
+
+    <div class="text-center text-muted small">
+      © 2026 All Rights Reserved
+    </div>
+
+  </div>
+</footer>
+<!------------------------------------------------------------------------------------------>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>// Login dropdown demo
+document.getElementById("loginSelect").addEventListener("change", function () {
+  if (this.value === "Logout") {
+    alert("You have logged out!");
+  }
+});
+
+// Cart click demo
+document.querySelector(".cart-icon").addEventListener("click", function () {
+  alert("Cart clicked!");
+});
+
+function addToCart(productName) {
+  alert(productName + " added to cart!");
+}
+function addToCart(product) {
+  alert(product + " added to cart!");
+}
+// Social icon click demo
+document.querySelectorAll(".social-icons i").forEach(icon => {
+  icon.addEventListener("click", () => {
+    alert("Social link clicked!");
+  });
+});
+function addToCart(product) {
+  alert(product + " added to cart!");
+}
+
+function shopNow() {
+  alert("Redirecting to shop...");
+}
+// Example JS (optional interaction)
+console.log("Why Choose Us section loaded");
+
+</script>
+
+</body>
+</html>

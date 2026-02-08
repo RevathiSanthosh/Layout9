@@ -1,0 +1,157 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== OFFER ===== */
+.offer-banner {
+  height: 300px;
+  border-radius: 20px;
+  background: url("a2.PNG") center/cover;
+  position: relative;
+}
+
+.offer-content {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+}
+
+.offer-content button {
+  background: #ff6f61;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+/* ===== TITLES ===== */
+.section-title {
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+/* ===== CATEGORIES ===== */
+.category-card {
+  border-radius: 12px;
+  padding: 10px;
+  background: #f5f5f5;
+}
+
+.category-card img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.category-card span {
+  display: block;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.category-card.active {
+  background: #8bcfd0;
+  color: #fff;
+}
+
+/* ===== PRODUCTS ===== */
+.product-card {
+  position: relative;
+  height: 260px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.product-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,.2));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 18px;
+  color: #fff;
+}
+
+.overlay p {
+  color: #ff6f61;
+  font-weight: bold;
+}
+
+.overlay button {
+  background: #ff6f61;
+  border: none;
+  color: #fff;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 13px;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* WHY US */
+.why-us {
+  background: #dfeff2;
+}
+
+.why-us h6 {
+  font-weight: 600;
+}
+
+.why-us p {
+  font-size: 14px;
+  color: #333;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  background: #fff;
+  border: 1px solid #eee;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,.05);
+  height: 100%;
+}
+
+.stars {
+  color: #ffb400;
+  margin-bottom: 8px;
+}
+
+.testimonial-card p {
+  font-size: 14px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.user img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.img-fluid
+{
+    height:400px;
+}

@@ -1,0 +1,67 @@
+body {
+  background: #f6f7fb;
+  font-family: 'Poppins', sans-serif;
+}
+
+.profile-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.profile-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.logout-btn {
+  border-radius: 20px;
+  padding: 6px 18px;
+}
+
+.viewed-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+}
+
+.viewed-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.viewed-card p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.order-item {
+  background: #fff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.btn-link {
+  border: none;
+  background: none;
+  color: #0d6efd;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Mobile adjustments */
+@media (max-width: 576px) {
+  .profile-card {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,60 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Title */
+.collection-title {
+  font-style: italic;
+  font-weight: 600;
+}
+
+/* Card */
+.collection-card {
+  position: relative;
+  height: 260px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.collection-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,.15));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 18px;
+  color: #fff;
+}
+
+.overlay h6 {
+  font-weight: 600;
+}
+
+.overlay p {
+  color: #ff6f61;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* Button */
+.overlay button {
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 18px;
+  font-size: 13px;
+}
+
+.overlay button:hover {
+  background: #ff3b2f;
+}
